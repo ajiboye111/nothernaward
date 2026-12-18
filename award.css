@@ -1,0 +1,329 @@
+:root{
+  --gold: #FFD700;
+  --champagne: #F5D67B;
+--black: #0A0A0A;
+--emerald: #0B3D2E;
+--ivory: #FFF8E7;
+--royal-purple: #4B0082;
+ --rose-gold: #E8B4A0;
+ --pure-white: #FFFFFF;
+ --royal-blue: #1A237E;
+ --ruby-red: #C40000;
+--bronze: #CD7F32;
+ --teal: #008080;
+ --primary: var(--gold);
+---secondary: var(--emerald);
+ --main: var(--gold);
+ --accent: var(--champagne);
+ --background: var(--black);
+--background-soft: rgba(10, 10, 10, 0.45);
+--background-overlay: linear-gradient(rgba(10,10,10,0.35), rgba(11,61,46,0.35), rgba(10,10,10,0.55));
+--background-card: rgba(255, 248, 231, 0.08);
+--text-main: var(--ivory);
+ --text-light: var(--pure-white);
+--text-gold: var(--gold);
+  --award-shadow: 0 10px 30px rgba(255, 215, 0, 0.6);
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items:  flex-start;
+  background: var(--accent);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  min-height: 150vh;
+  background-blend-mode: overlay;
+  animation: bgchange 20s infinite, fadeIn 2s ease-in, zoomOut 20s ease-out;
+}
+
+@keyframes bgchange{
+  0%{
+    background-image: url(https://i.ibb.co/BVZsb0z5/IMG-20261209-WA2047.jpg);
+  }
+  25%{
+   background-image: url(https://i.ibb.co/qQ4rrGX/IMG-20261209-WA7937.jpg);
+  }
+  50%{
+    background-image: url(https://i.ibb.co/v6yM3Cfq/IMG-20261209-WA4608.jpg);
+  }
+  75%{
+    background-image: url(https://i.ibb.co/mrkdBmcW/IMG-20261209-WA1572.jpg);
+  }
+  100%{
+   background-image: url(https://i.ibb.co/BVZsb0z5/IMG-20261209-WA2047.jpg);
+  }
+}
+
+@keyframes fadeIn{
+  from{
+    opacity: 0;
+  }
+  to{
+    opacity: 1;
+  }
+}
+@keyframes zoomOut{
+  from{
+    transform: scale(1.20);
+  }
+  to{
+    transform: scale(1);
+  }
+}
+.head h2{
+  font-size: 20px;
+  font-weight: 700;
+}
+.head{
+  text-align: center;
+  color: var(--pure-white);
+}
+.head h3{
+  font-size: 18px;
+  font-weight: 400;
+}
+.circle-image{
+  width: 120px;
+  height: 120px;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  margin-left: 120px;
+  margin-top: 10px;
+  border: 2px solid #a1a2f4;
+  border-radius: 50%;
+}
+h1{
+  text-align: center;
+  font-size: 18px;
+}
+
+.award-star{
+  padding: 40px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+}
+.award{
+  background: var(--background-soft);
+  padding: 20px;
+  box-shadow: var(--award-shadow);
+  text-align: center;
+  font-size: 25px;
+  font-weight: 200;
+  border-radius: 15px;
+  color: var(--bronze);
+}
+.candidate{
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 30px;
+  margin-top: -20px;
+}
+.candidate-text{
+  background: var(--ivory);
+  padding: 30px;
+  border-radius: 16px;
+  color: var(--teal);
+}
+.vote{
+  padding: 40px;
+  text-align: center;
+}
+.footer{
+  margin-top: -50px;
+  text-align: center;
+  color: var(--ivory);
+  background: var(--background-soft);
+  padding: 18px 10px 12px;
+  border-radius: 0 0 20px 20px;
+  font-size: 12px;
+  line-height: 1.6;
+  box-shadow: var(--award-shadow);
+}
+
+.footer p:first-child{
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.vote h2{
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+.vote p{
+  margin-top: -15px;
+  font-weight: 600;
+}
+@media(max-width: 500px){
+  body{
+    padding: 10px;
+    margin-top: 0;
+  }
+  .head h2{
+    font-size: 17px;
+  }
+  .head h3{
+    font-size: 12px;
+  }
+  h1{
+    font-size: 15px;
+  }
+  .circle-image{
+    width: 95px;
+    height: 95px;
+  }
+  .award-star{
+    grid-template-columns: 1fr 1fr,;
+    gap: 10px;
+  }
+  .award{
+    padding: 12px 6px;
+    font-size: 12px;
+  }
+  .candidate-text{
+    padding: 12px;
+  }
+}
+.award1{
+  animation: slideRight 1s ease-in 1s both, bounce 1s ease-out 2s both;
+}
+
+@keyframes slideRight{
+  from{
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes bounce{
+  0%{ transform: translateY(0); }
+  50%{ transform: translateY(-10px); }
+  100%{ transform: translateY(0); }
+}
+.award2{
+  animation-name: pulse, fadeIn-Left;
+  animation-duration: 4s;
+  animation-delay: 3s;
+  animation-timing-function: ease;
+}
+@keyframes pulse{
+  0%{
+    transform: scale(1);
+  }
+  50%{
+    transform: scale(1.2);
+  }
+  100%{
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn-Left{
+  from{
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.award3{
+  animation-name: fadeIn-Up, slideLeft;
+  animation-duration: 4s;
+  animation-direction: 3s;
+}
+
+@keyframes fadeIn-Up{
+  from{
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideLeft{
+  from{
+    transform: translateX(-400px);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.award4{
+  animation-name: slideRight;
+  animation-duration: 4s;
+  animation-direction: 3s;
+}
+@keyframes slideRight{
+  from{
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.circle-image{
+  animation-name: flip, spin;
+  animation-duration: 3s;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-direction: normal;
+  animation-play-state: running;
+}
+@keyframes flip{
+  from{
+    transform: rotateY(0deg);
+  }
+  to{
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes spin{
+  from{
+    transform: rotate(0deg);
+  }
+  to{
+    transform: rotate(360deg);
+  }
+}
+.slide{
+  animation-name: slideLeft;
+  animation-duration: 8s;
+  animation-delay: 9s;
+  animation-timing-function: ease;
+}
+
+@keyframes slideLeft{
+  from{
+    transform: translateX(-400px);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
